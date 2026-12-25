@@ -18,6 +18,7 @@ tiên GPU).
 
 ### Cài đặt và cập nhật
 
+- **Bộ cài (nên dùng)**: tải `DaoMaiViewPhone-Setup-<phiên bản>.exe` và chạy. Cài cho người dùng hiện tại (không cần quyền quản trị) vào `%LOCALAPPDATA%\Programs\DaoMaiViewPhone`, tạo lối tắt ở Desktop và Start. Gỡ ở **Cài đặt Windows → Ứng dụng → DaoMai View Phone** hoặc chạy `uninstall.exe`; dữ liệu người dùng được giữ lại. Cài im lặng: thêm `--quiet` (và `--dir <thư mục>` nếu muốn). Bộ cài chưa có chữ ký tin cậy nên Windows SmartScreen có thể cảnh báo.
 - **Windows 10/11**: tải `DaoMaiView-<phiên bản>.zip`, giải nén ra một thư mục, chạy `DaoMaiView.exe`. Lần đầu
   điện thoại phải bật *Gỡ lỗi USB* và bấm *Cho phép* khi máy hỏi.
 - **Tự cập nhật** (Windows): app tự kiểm bản mới khi mở, tải nền, kiểm **chữ ký số** và sha256, rồi thay file và mở
@@ -130,6 +131,7 @@ available).
 
 ### Install and update
 
+- **Setup (recommended)**: download `DaoMaiViewPhone-Setup-<version>.exe` and run it. Per-user install (no administrator rights) in `%LOCALAPPDATA%\Programs\DaoMaiViewPhone` with Desktop and Start shortcuts. Remove it from **Windows Settings → Apps → DaoMai View Phone** or with `uninstall.exe`; user data is kept. Silent install: `--quiet` (optionally `--dir <folder>`). The setup file has no trusted signature, so Windows SmartScreen may warn.
 - **Windows 10/11**: download `DaoMaiView-<version>.zip`, extract to a folder, run `DaoMaiView.exe`. On first
   connect, enable *USB debugging* on the phone and tap *Allow*.
 - **Auto-update** (Windows): checks on start, downloads in the background, verifies the **digital signature** and

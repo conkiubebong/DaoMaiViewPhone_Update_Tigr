@@ -1,10 +1,10 @@
 {
-  "build": 69,
+  "build": 70,
   "min_build": 0,
-  "notes": "Cửa sổ xem riêng: mở được các hộp Cài APK, Nhập/Xuất/Phân phối file, Console, Clipboard, Proxy, Wi-Fi, Vuốt tự động, Ghi và Chạy thao tác; đổi tên, đổi số; sửa lỗi lớp mất kết nối che hộp thoại.",
-  "sha256": "f701b57259ccb29967b533fde3fc09b9f75469ae6bbcf8203124072e51844ebe",
-  "sig": "rcrGFBanEvs07EPHZ9RQPuzv1jw+zH+9SuGe1VN9lCOK4d8ek2TTAmh0+iVFvM21241oncU0JweoQWycd/SxCQ==",
-  "size": 13260967,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.69/DaoMaiView-1.0.69.zip",
-  "version": "1.0.69"
+  "notes": "Có bộ cài Setup (cài, gỡ trong Cài đặt Windows). Các hộp thoại kéo, co giãn được và không che màn hình chính; cửa sổ xem riêng dùng hộp nhỏ kiểu điện thoại. Console lệnh sắp xếp lại, chạy nhiều dòng; phân phối văn bản hai khung; clipboard ghi được nhiều dòng; đổi bàn phím và cụm từ nhanh chạy ngay trong cửa sổ xem riêng.",
+  "sha256": "a46f6ad2567c431b35a774cb94ddb7328294c6241f3c0a34b88f29cabcae24a8",
+  "sig": "XVHNx938zyz4pbzVVyRz1oiKPLZFQk6ybrd4WUIqCKYvkCF+SwtGJfZwgxGlJ3N0tVfJdRDjlNyg9iPBuEeZBg==",
+  "size": 13278210,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.70/DaoMaiView-1.0.70.zip",
+  "version": "1.0.70"
 }
