@@ -1,6 +1,6 @@
-**Phiên bản này được Dựng trên tigr thuần** (viết bằng ngôn ngữ [Tigr / DaoMai](https://github.com/conkiubebong/Tigr); chỉ có bản Windows x64).
+**Phiên bản này được Dựng trên tigr thuần** (viết bằng ngôn ngữ [Tigr / DaoMai](https://github.com/conkiubebong/Tigr); bản đầy đủ là Windows x64; Linux x86_64 mới có trình xem dòng lệnh thử nghiệm; chưa có macOS).
 
-*This edition is built in pure Tigr and is Windows x64 only. Bản chuyển từ Rust sang còn mới: chưa phải mọi chức năng đều đã được thử trên máy thật.*
+*This edition is built in pure Tigr. The full app is Windows x64; Linux x86_64 has only an experimental command-line viewer; there is no macOS build. Bản chuyển từ Rust sang còn mới: chưa phải mọi chức năng đều đã được thử trên máy thật.*
 
 # Dao Mai View Phone
 
