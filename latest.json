@@ -1,10 +1,10 @@
 {
-  "build": 68,
+  "build": 69,
   "min_build": 0,
-  "notes": "Bản dựng trên Tigr thuần. Cửa sổ xem riêng hết giật, báo mất kết nối và có nút kết nối lại cho Wi-Fi/OTG, nhãn USB/OTG/WIFI, bấm số hoặc serial để chép.",
-  "sha256": "0816a4804bd6440e9dab0b4bf2f063d02f70d29144554dd068b92598ef4ef4b0",
-  "sig": "g4S7hB0koRMZyO8R4Xk3WEyEaz3yv8HJW9VoFr601d8KUQHV6rwqA4jRYMXJQOkHd4kUsala5aSVWq9RLb5qBQ==",
-  "size": 13237876,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.68/DaoMaiView-1.0.68.zip",
-  "version": "1.0.68"
+  "notes": "Cửa sổ xem riêng: mở được các hộp Cài APK, Nhập/Xuất/Phân phối file, Console, Clipboard, Proxy, Wi-Fi, Vuốt tự động, Ghi và Chạy thao tác; đổi tên, đổi số; sửa lỗi lớp mất kết nối che hộp thoại.",
+  "sha256": "f701b57259ccb29967b533fde3fc09b9f75469ae6bbcf8203124072e51844ebe",
+  "sig": "rcrGFBanEvs07EPHZ9RQPuzv1jw+zH+9SuGe1VN9lCOK4d8ek2TTAmh0+iVFvM21241oncU0JweoQWycd/SxCQ==",
+  "size": 13260967,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.69/DaoMaiView-1.0.69.zip",
+  "version": "1.0.69"
 }
