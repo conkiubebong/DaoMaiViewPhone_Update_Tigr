@@ -19,6 +19,7 @@ tiên GPU).
 ### Cài đặt và cập nhật
 
 - **Bộ cài (nên dùng)**: tải `DaoMaiViewPhone-Setup-<phiên bản>.exe` và chạy. Cài cho người dùng hiện tại (không cần quyền quản trị) vào `%LOCALAPPDATA%\Programs\DaoMaiViewPhone`, tạo lối tắt ở Desktop và Start. Gỡ ở **Cài đặt Windows → Ứng dụng → DaoMai View Phone** hoặc chạy `uninstall.exe`; dữ liệu người dùng được giữ lại. Cài im lặng: thêm `--quiet` (và `--dir <thư mục>` nếu muốn). Bộ cài chưa có chữ ký tin cậy nên Windows SmartScreen có thể cảnh báo.
+- **Linux x86_64 (chỉ là trình xem dòng lệnh, thử nghiệm)**: cài `daomai-view_<phiên bản>_amd64.deb`, hoặc giải nén `DaoMaiView-<phiên bản>-linux-x86_64-experimental.tar.gz` rồi chạy `daomai-view` không cần cài. Cần X11, adb và một phiên scrcpy đang chạy.
 - **Windows 10/11**: tải `DaoMaiView-<phiên bản>.zip`, giải nén ra một thư mục, chạy `DaoMaiView.exe`. Lần đầu
   điện thoại phải bật *Gỡ lỗi USB* và bấm *Cho phép* khi máy hỏi.
 - **Tự cập nhật** (Windows): app tự kiểm bản mới khi mở, tải nền, kiểm **chữ ký số** và sha256, rồi thay file và mở
@@ -132,6 +133,7 @@ available).
 ### Install and update
 
 - **Setup (recommended)**: download `DaoMaiViewPhone-Setup-<version>.exe` and run it. Per-user install (no administrator rights) in `%LOCALAPPDATA%\Programs\DaoMaiViewPhone` with Desktop and Start shortcuts. Remove it from **Windows Settings → Apps → DaoMai View Phone** or with `uninstall.exe`; user data is kept. Silent install: `--quiet` (optionally `--dir <folder>`). The setup file has no trusted signature, so Windows SmartScreen may warn.
+- **Linux x86_64 (experimental command-line viewer only)**: install `daomai-view_<version>_amd64.deb`, or extract `DaoMaiView-<version>-linux-x86_64-experimental.tar.gz` and run `daomai-view` without installing. Needs X11, adb and a running scrcpy session.
 - **Windows 10/11**: download `DaoMaiView-<version>.zip`, extract to a folder, run `DaoMaiView.exe`. On first
   connect, enable *USB debugging* on the phone and tap *Allow*.
 - **Auto-update** (Windows): checks on start, downloads in the background, verifies the **digital signature** and
