@@ -1,10 +1,10 @@
 {
-  "build": 71,
+  "build": 72,
   "min_build": 0,
-  "notes": "Hộp thoại nổi kéo, co giãn và mở nhiều hộp cùng lúc; thanh điều hướng trên ô màn nhỏ; viền cam cho máy đang chạy tác vụ; đưa file đúng user Android; wipe trong TWRP; khay truyền tệp; giảm rò bộ nhớ.",
-  "sha256": "a0551f157920a3d0332fd519973386943ac7fe9b5e4a9b4892e1d07fd7aeb630",
-  "sig": "mdZg2ArfLo2Vlli5KDpEK91hyCvVYWUMLDMyqK/h0PW9NSrxhCkNIn6xgh2+YJWDAO1jpEcfKe9JqRjJ02UqAQ==",
-  "size": 13491225,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.71/DaoMaiView-1.0.71.zip",
-  "version": "1.0.71"
+  "notes": "Tab Chat mới; màn lớn không còn kẹt ảnh mờ; bỏ ảnh cũ khi máy khởi động lại; gõ tiếng Việt, Trung, Nhật, Hàn; quét LAN nhanh hơn; thao tác đồng bộ phản hồi nhanh hơn.",
+  "sha256": "4533cdf0d6290df86abb8df668b1f93e7798008e460a88d7140323ced7ca2ec7",
+  "sig": "XHye/zflt0txPwmF8PnkuLH7uVZEe8FXbnzHh4cFzHwwFH0JakSgbwYX9etV4BS2tfyVMMvyJIhc2gNQ36fRAA==",
+  "size": 14593991,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.72/DaoMaiView-1.0.72.zip",
+  "version": "1.0.72"
 }
