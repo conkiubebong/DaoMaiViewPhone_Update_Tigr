@@ -1,10 +1,10 @@
 {
-  "build": 73,
+  "build": 74,
   "min_build": 0,
-  "notes": "Đăng nhập và kích hoạt chuyển sang máy chủ mới, giữ nguyên tài khoản; sửa lỗi Chat bị khoá tạm liên tục.",
-  "sha256": "9600ca96a6f4092f717c29ab976946e79f0eda395ea96fa767d306ecb74bbf82",
-  "sig": "pc+JUQ0Bs5cZBBhnjEISEmNSmjnKqXhU23tkBYjGIWhUy6WX6rBMPSWTx66/9gPEhTmtIk+JTHV6z/hlsCDKCA==",
-  "size": 14594213,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.73/DaoMaiView-1.0.73.zip",
-  "version": "1.0.73"
+  "notes": "Chat mới: tách hai tab Thế giới và Tin nhắn, giao diện bo góc có ảnh đại diện; admin xoá, ghim, cấm và khoá kênh. Cập nhật thư viện giao diện và compiler.",
+  "sha256": "7a79553f2db2acc639a2f86f105235cfc23419155dafe9f6d008b6e8cd12f938",
+  "sig": "9WvagQdJpX1CQ9lX7Qvf3fHTah51y2+cvC3dY7kJI/ty899Cdp6Nsl1cs7N9oKnOOWK8ezI9SNNZwswe9AEsAQ==",
+  "size": 14658288,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.74/DaoMaiView-1.0.74.zip",
+  "version": "1.0.74"
 }
