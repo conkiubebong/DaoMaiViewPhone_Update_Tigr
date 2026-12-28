@@ -1,10 +1,10 @@
 {
-  "build": 72,
+  "build": 73,
   "min_build": 0,
-  "notes": "Tab Chat mới; màn lớn không còn kẹt ảnh mờ; bỏ ảnh cũ khi máy khởi động lại; gõ tiếng Việt, Trung, Nhật, Hàn; quét LAN nhanh hơn; thao tác đồng bộ phản hồi nhanh hơn.",
-  "sha256": "4533cdf0d6290df86abb8df668b1f93e7798008e460a88d7140323ced7ca2ec7",
-  "sig": "XHye/zflt0txPwmF8PnkuLH7uVZEe8FXbnzHh4cFzHwwFH0JakSgbwYX9etV4BS2tfyVMMvyJIhc2gNQ36fRAA==",
-  "size": 14593991,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.72/DaoMaiView-1.0.72.zip",
-  "version": "1.0.72"
+  "notes": "Đăng nhập và kích hoạt chuyển sang máy chủ mới, giữ nguyên tài khoản; sửa lỗi Chat bị khoá tạm liên tục.",
+  "sha256": "9600ca96a6f4092f717c29ab976946e79f0eda395ea96fa767d306ecb74bbf82",
+  "sig": "pc+JUQ0Bs5cZBBhnjEISEmNSmjnKqXhU23tkBYjGIWhUy6WX6rBMPSWTx66/9gPEhTmtIk+JTHV6z/hlsCDKCA==",
+  "size": 14594213,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.73/DaoMaiView-1.0.73.zip",
+  "version": "1.0.73"
 }
