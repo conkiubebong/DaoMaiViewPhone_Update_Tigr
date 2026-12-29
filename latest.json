@@ -1,10 +1,10 @@
 {
-  "build": 75,
+  "build": 76,
   "min_build": 0,
-  "notes": "Sửa lỗi: bấm tab Thế giới trong Chat không còn mở nhầm bảng của nút Thêm.",
-  "sha256": "387bfe4f8ac4b0f6a5374bfbf59c29d3d8e0ea7a54a987426c27a2d270f68c96",
-  "sig": "37SlYd8hDaMoLV3cfhf+hkAeMkYz/w2qG4blDbdi5Yj/k1CrcZQFAOKjQGkNVufXbAjx2NsGPM1dYiMli0NTDQ==",
-  "size": 14658272,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.75/DaoMaiView-1.0.75.zip",
-  "version": "1.0.75"
+  "notes": "Thêm tiếng Tây Ban Nha và bộ chữ Tigr; gõ, dán tiếng Việt, Trung, Nhật, Hàn, Thái không còn mất chữ; hộp thoại không còn đổi chiều cao khi mở.",
+  "sha256": "fdb6153f016b85316008a121494ec650b0a8b706c6c6fb8c5c2a97a4c10dab8c",
+  "sig": "NG6nMt55Xy9Rrm/o4aYB3uPPai56S3Uu5erN6TsdAw3489ZJ7fyGujKBz0+rLvaAdATgJ4pfRad+9BvYb11RBA==",
+  "size": 15637194,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases/download/v1.0.76/DaoMaiView-1.0.76.zip",
+  "version": "1.0.76"
 }
